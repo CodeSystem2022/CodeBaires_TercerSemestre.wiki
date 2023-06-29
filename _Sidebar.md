@@ -2,9 +2,9 @@
 
 :star: [Metodología de trabajo](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/Metodolog%C3%ADa-de-trabajo)
 
-:star: [Tablero del proyecto](https://github.com/orgs/CodeSystem2022/projects/696)
+:star: [Tablero del proyecto](https://github.com/orgs/CodeSystem2022/projects/17)
 
-:star: [Workflow](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Workflow)
+:star: [Workflow](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/Workflow)
 
 :star: [Librería: Sqlite 3](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Librer%C3%ADa:--Sqlite-3)
 

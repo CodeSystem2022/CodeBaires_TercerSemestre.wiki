@@ -4,8 +4,6 @@
 
 Tercer Semestre 2023
 
-Tercer Semestre 2023
-
 
 Ejercicios en:
 

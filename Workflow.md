@@ -1,5 +1,3 @@
-#WORKFLOW:
-
 Contaremos con la rama main y por cada card (issue) correspondiente a la tarea asignada se creará una rama que luego de finalizada será commiteada, pusheada y se realizará un pull request para mergear a la rama main.
 
 

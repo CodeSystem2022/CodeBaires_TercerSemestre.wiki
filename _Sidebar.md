@@ -10,6 +10,6 @@
 
 :star: [Python](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/Python)
 
-:star: [Javascript](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Librer%C3%ADa:-Pillow)
+:star: [Javascript](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/Javascript)
 
-:star: [Cómo ejecutar el proyecto](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/C%C3%B3mo-ejecutar-el-proyecto)
+:star: [HTML y CSS](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/C%C3%B3mo-ejecutar-el-proyecto)

@@ -12,4 +12,4 @@
 
 :star: [Javascript](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/Javascript)
 
-:star: [HTML y CSS](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/C%C3%B3mo-ejecutar-el-proyecto)
+:star: [HTML y CSS](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/HTML-y-CSS)

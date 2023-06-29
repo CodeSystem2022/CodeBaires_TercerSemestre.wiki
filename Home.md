@@ -1,5 +1,4 @@
-# Bienvenidos a nuestra Wiki
-<h1 align="center">  CodeBaires_Mc UTN </h1>
+<h1 align="center">  Bienvenidos a nuestra Wiki </h1>
 
 ![image](https://user-images.githubusercontent.com/77170481/235795845-49895c13-c373-49ed-8a60-b71fafe951cf.png)
 

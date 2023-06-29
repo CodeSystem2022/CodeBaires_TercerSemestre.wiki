@@ -1,8 +1,6 @@
 :star: [Home](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki)
 
-:star: [Metodología de trabajo](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Explicaci%C3%B3n-del-Proyecto)
-
-:star: [Metodología de trabajo](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Metodolog%C3%ADa-de-trabajo)
+:star: [Metodología de trabajo](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/Metodolog%C3%ADa-de-trabajo)
 
 :star: [Tablero del proyecto](https://github.com/orgs/CodeSystem2022/projects/696)
 

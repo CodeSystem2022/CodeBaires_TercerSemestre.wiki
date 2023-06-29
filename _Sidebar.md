@@ -8,7 +8,7 @@
 
 :star: [Java](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/Java)
 
-:star: [Python](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Librer%C3%ADa:--Tkinter)
+:star: [Python](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/Python)
 
 :star: [Javascript](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Librer%C3%ADa:-Pillow)
 

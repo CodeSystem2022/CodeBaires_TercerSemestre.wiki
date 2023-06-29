@@ -6,10 +6,10 @@
 
 :star: [Workflow](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/Workflow)
 
-:star: [Librería: Sqlite 3](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Librer%C3%ADa:--Sqlite-3)
+:star: [Java](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/wiki/Java)
 
-:star: [Librería: Tkinter](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Librer%C3%ADa:--Tkinter)
+:star: [Python](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Librer%C3%ADa:--Tkinter)
 
-:star: [Librería: Pillow](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Librer%C3%ADa:-Pillow)
+:star: [Javascript](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Librer%C3%ADa:-Pillow)
 
 :star: [Cómo ejecutar el proyecto](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/C%C3%B3mo-ejecutar-el-proyecto)

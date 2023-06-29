@@ -1,3 +1,7 @@
+
+![image](https://github.com/CodeSystem2022/CodeBaires_TercerSemestre/assets/77170481/c4b80d5e-b9fd-40a0-8855-94b1a1568acd)
+
+
 ## **_Desde su lanzamiento en 1995, el lenguaje de programación de Java ha sido uno de los más populares y utilizados por diseñadores, programadores e informáticos. Su crecimiento ha sido tan grande que hoy en día son pocas las industrias que no utilizan alguna de sus aplicaciones para la creación de sitios web, sistemas informáticos y software._**
 
 ## ¿Qué es Java?

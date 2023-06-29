@@ -54,14 +54,3 @@ Debido a que Java integra los procesos de compilación e interpretación, es rea
 * **_Distributividad:_** Este lenguaje está pensado para distribuir operaciones entre diferentes equipos. Al emplear soluciones online, es posible dividir tareas y funcionalidades entre dos o más sistemas y compartir información para que el programa corra eficientemente.
 
 * **_Independencia:_** Java es uno de los sistemas con mayor independencia. Esto también significa que su sintaxis y objetos son ampliamente reconocidos y es mucho más fácil integrarlos a un equipo. Con un sistema de código cerrado, realmente fácil de aprender, ofrece una experiencia de uso simple y destaca por su rendimiento.
-
-
-
-
-
-
-
-
-
-
-
